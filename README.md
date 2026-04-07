@@ -58,9 +58,8 @@ A production-ready AI chatbot web application built with React, Node.js, MongoDB
 | Vercel | Frontend hosting | Free |
 | Render | Backend hosting | Free |
 
----
-
 ## 📁 Project Structure
+```
 ai-chatbot/
 ├── client/                     # React Frontend
 │   └── src/
@@ -79,7 +78,7 @@ ai-chatbot/
 │   └── services/               # OpenRouter AI service
 │
 └── README.md
----
+```
 
 ## 🚀 Getting Started
 
